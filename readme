@@ -1,4 +1,4 @@
-  # Centralized Log Monitoring & Error Detection System
+  Centralized Log Monitoring & Error Detection System
 
 ## Project Overview
 A Python-based application designed to collect, monitor and analyze system and application logs from multiple sources. It helps identify errors, failed login attempts and recurring system failures through a centralized dashboard.
