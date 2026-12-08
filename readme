@@ -1,1 +1,45 @@
+  # Centralized Log Monitoring & Error Detection System
 
+## Project Overview
+A Python-based application designed to collect, monitor and analyze system and application logs from multiple sources. It helps identify errors, failed login attempts and recurring system failures through a centralized dashboard.
+
+## Features
+- Collect logs from multiple sources.
+- Detect ERROR, WARNING and CRITICAL messages.
+- Categorize log entries based on severity.
+- Identify repeated failed login attempts.
+- Store log records in an SQLite database.
+- Visualize log statistics through a dashboard.
+- Generate alerts for critical errors.
+- Generate and download log reports.
+
+## Technologies Used
+- Python
+- SQLite
+- Streamlit
+- Regular Expressions (Regex)
+- Plotly
+- Linux
+
+## Project Modules
+1. Log Collection
+2. Log Parsing and Processing
+3. Error Detection and Categorization
+4. Database Management
+5. Monitoring Dashboard
+6. Alert and Report Generation
+
+## Project Objective
+To develop a centralized log monitoring solution that simplifies log analysis, helps detect system errors and improves visibility into application and system activities.
+
+## Project Type
+Group Micro Project (2 Members)
+
+## Project Status
+Under Development
+
+## Future Enhancements
+- Real-time log monitoring.
+- Support for additional log formats.
+- Advanced anomaly detection.
+- Email notifications for critical alerts.
